@@ -1,8 +1,8 @@
 {
-  "task_idx": 37,
-  "offset": 900,
-  "aptoide_unique": 0,
-  "dupes_skipped": 0,
-  "rejected_untrusted": 68876,
-  "last_stop_reason": "time_budget_18m"
+  "task_idx": 62,
+  "offset": 0,
+  "aptoide_unique": 365,
+  "dupes_skipped": 12,
+  "rejected_untrusted": 9739,
+  "last_stop_reason": "all_tasks_completed"
 }
